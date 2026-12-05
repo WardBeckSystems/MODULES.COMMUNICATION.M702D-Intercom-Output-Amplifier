@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "COMMUNICATION" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/IO/M702D.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/COMMUNICATION/MODULES.COMMUNICATION.M702D-Intercom-Output-Amplifier/PINOUTS/M702D.pins.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M702D_0_1"
       (rectangle (start -17.78 27.94) (end 17.78 -27.94) (stroke (width 0.254) (type default) (color 42 78 154 1)) (fill (type color) (color 228 234 248 1)))
     )
